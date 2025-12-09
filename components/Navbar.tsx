@@ -20,9 +20,7 @@ export default function Navbar(){
     const { setTheme } = useTheme()
     
     return <nav className="p-4 flex items-center justify-between">
-        {/*LEFT SIDE */}
-            <SidebarTrigger />                     
-        {/*RIGHT SIDE */}
+        <SidebarTrigger />                     
         <div className="flex items-center gap-4">
             <Link href=''>Dashboard</Link>
             <Button>Text hier</Button>

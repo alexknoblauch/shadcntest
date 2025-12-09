@@ -51,7 +51,7 @@ const items = [
 export default function AppSidebar() {
 
   return (
-    <Sidebar collapsible="icon">
+    <Sidebar >
         <SidebarHeader>
             <SidebarMenu>
                 <SidebarMenuItem>
@@ -63,6 +63,7 @@ export default function AppSidebar() {
                 </SidebarMenuItem>
             </SidebarMenu>
         </SidebarHeader>
+
       <SidebarContent>
         <SidebarGroup>
           <SidebarGroupLabel>Application</SidebarGroupLabel>
@@ -88,6 +89,7 @@ export default function AppSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
+
       <SidebarFooter>
         <SidebarMenu>
             <SidebarMenuItem>

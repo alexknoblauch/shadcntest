@@ -35,7 +35,7 @@ export default async function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased flex min-h-screen`}
       >
         <ThemeProvider
           attribute="class"
@@ -44,8 +44,7 @@ export default async function RootLayout({
           disableTransitionOnChange
         >
           <SidebarProvider defaultOpen={defaultOpen}>                          {/*Default Open State*/}
-            <AppSidebar />
-            <main className="w-full">
+            <main className="flex-1">
               <Navbar />
               <div className="px-4">{children}</div>
             </main>
