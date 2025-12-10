@@ -2,6 +2,7 @@ import AppBarchart from "@/components/AppBarChart";
 import AppAreaChart from "@/components/AppAreaChart";
 import { AppPieChart } from "@/components/AppPieChart";
 import { CardList } from "@/components/CardList";
+import TodoList from "@/components/TodoList";
 
 export default function Home() {
   return (
@@ -9,7 +10,7 @@ export default function Home() {
       <div className="bg-primary-foreground p-4 rounded-lg sm:col-span-2 "><AppBarchart /></div>
       <div className="bg-primary-foreground p-4 rounded-lg"><CardList title='' /></div>
       <div className="bg-primary-foreground p-4 rounded-lg"><AppPieChart /></div>
-      <div className="bg-primary-foreground p-4 rounded-lg">Test</div>
+      <div className="bg-primary-foreground p-4 rounded-lg"><TodoList /></div>
       <div className="bg-primary-foreground p-4 rounded-lg sm:col-span-2 "><AppAreaChart /></div>
       <div className="bg-primary-foreground p-4 rounded-lg"><CardList title='popularContent' /></div>
     </div>
